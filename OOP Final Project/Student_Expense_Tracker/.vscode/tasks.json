@@ -1,0 +1,24 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "-I", "include",
+        "-o", "output/ExpenseTracker",
+        "src/Utils.cpp",
+        "src/Transaction.cpp",
+        "src/Expense.cpp",
+        "src/Income.cpp",
+        "src/Category.cpp",
+        "src/Budget.cpp",
+        "src/User.cpp",
+        "src/main.cpp"
+      ],
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}

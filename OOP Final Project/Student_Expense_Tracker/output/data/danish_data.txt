@@ -1,0 +1,7 @@
+10000
+1 Income 25000 2026-12-01 Salary
+2 Expense 900 2026-12-02 Fuel
+3 Expense 650 2026-12-04 Food
+4 Expense 1800 2026-12-06 Rent
+5 Expense 500 2026-12-08 Mobile
+6 Expense 1250 2026-12-10 Groceries

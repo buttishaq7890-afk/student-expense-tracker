@@ -1,0 +1,7 @@
+12000
+1 Income 18000 2026-12-01 Scholarship
+2 Expense 650 2026-12-02 Groceries
+3 Expense 300 2026-12-03 Transport
+4 Expense 950 2026-12-05 Printing
+5 Expense 1200 2026-12-07 Books
+6 Expense 450 2026-12-10 Snacks

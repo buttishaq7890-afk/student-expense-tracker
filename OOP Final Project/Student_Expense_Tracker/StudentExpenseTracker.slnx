@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="StudentExpenseTracker.vcxproj" Id="9773df95-e71f-460c-bc29-3c873001e6d9" />
+</Solution>

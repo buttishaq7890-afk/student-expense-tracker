@@ -1,0 +1,6 @@
+3000
+1 Income 14000 2026-12-01 Allowance
+2 Expense 550 2026-12-02 Food
+3 Expense 300 2026-12-03 Transport
+4 Expense 1800 2026-12-05 Books
+5 Expense 650 2026-12-08 Food

@@ -1,0 +1,7 @@
+8200
+1 Income 15000 2026-12-01 Allowance
+2 Expense 400 2026-12-02 Transport
+3 Expense 750 2026-12-04 Food
+4 Expense 1300 2026-12-06 CourseBooks
+5 Expense 550 2026-12-09 Stationery
+6 Income 2500 2026-12-11 Tutoring

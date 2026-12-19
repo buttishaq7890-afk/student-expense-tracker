@@ -1,0 +1,7 @@
+6500
+1 Income 22000 2026-12-01 PartTimeJob
+2 Expense 800 2026-12-02 Food
+3 Expense 450 2026-12-03 Fuel
+4 Expense 1100 2026-12-05 Hostel
+5 Expense 600 2026-12-08 Printing
+6 Expense 900 2026-12-10 Groceries
